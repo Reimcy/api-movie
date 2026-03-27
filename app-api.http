@@ -3,7 +3,7 @@
 GET http://localhost:1234/movies
 
 ### Recuperar una pelicula por su ID
-GET http://localhost:1234/movies/2
+GET http://localhost:1234/movies/5
 
 ### Recuperar una pelicula por un genero
 
